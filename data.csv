@@ -1,0 +1,19 @@
+problem_id,problem_name,contest_div,rating,topic,solved,attempts,time_minutes,date
+1867B,XOR Palindromes,Div. 2,1100,bitmasks,True,1,18,2026-12-01
+1787B,Number Factorization,Div. 2,1100,number theory,True,2,27,2026-12-03
+1915A,Odd One Out,Div. 4,800,implementation,True,1,4,2026-12-04
+1915B,Not Quite Latin Square,Div. 4,800,implementation,True,1,8,2026-12-04
+1915C,Can I Square?,Div. 4,800,math,True,1,10,2026-12-04
+1915D,Unnatural Language Processing,Div. 4,900,greedy,True,2,22,2026-12-05
+1921A,Square,Div. 3,800,geometry,True,1,5,2026-12-08
+1921B,Arranging Cats,Div. 3,800,greedy,True,1,12,2026-12-08
+1921C,Sending Messages,Div. 3,900,greedy,True,1,16,2026-12-08
+1921D,Very Different Array,Div. 3,1100,two pointers,False,3,40,2026-12-08
+1873E,Building an Aquarium,Div. 4,1100,binary search,True,2,31,2026-12-12
+1850E,Cardboard for Pictures,Div. 4,1100,binary search,True,1,25,2026-12-14
+1907B,YetnotherrokenKeoard,Div. 3,1000,data structures,True,1,19,2026-12-16
+1907C,Removal of Unattractive Pairs,Div. 3,1200,strings,False,2,35,2026-12-16
+1899B,250 Thousand Tons of TNT,Div. 3,1100,number theory,True,2,29,2026-12-19
+1899C,Yarik and Array,Div. 3,1100,dp,True,1,24,2026-12-20
+1914D,Three Activities,Div. 3,1200,greedy,False,2,38,2026-12-21
+1914C,Quests,Div. 3,1100,greedy,True,1,17,2026-12-21
